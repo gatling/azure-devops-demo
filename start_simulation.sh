@@ -78,7 +78,7 @@ statuses=(
 command -v jq >/dev/null 2>&1 || { echo >&2 "Please install jq to use this script: https://stedolan.github.io/jq/download/. Aborting."; exit 1; }
 
 if [ -z "$GATLING_ENTERPRISE_API_TOKEN" ]; then
-  echo "An API token is required to call the Gatling Enterprise server; see https://docs.gatling.io/reference/execute/cloud/admin/api-tokens/ and create a token with the role 'Configurer'."
+  echo "An API token is required to call the Gatling Enterprise server; see https://docs.gatling.io/reference/administration/api-tokens/ and create a token with the role 'Configurer'."
   echo "You can then set your API token's value in the environment variable GATLING_ENTERPRISE_API_TOKEN."
   exit 1
 fi
